@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#161817">
   <meta name="description" content="Movimento turns human movement into practical insight for sport, education, accessibility and physical AI.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='32' fill='%23171917'/><circle cx='32' cy='32' r='15' fill='none' stroke='%23c8ff32' stroke-width='5'/></svg>">
-  <title>Movimento — Human motion, made useful</title>
+  <title>Movimento — Move Beyond Limits</title>
   <style>
     :root {
       --ink: #171917;
@@ -165,6 +165,22 @@
     .proof-item:last-child { border-right: 0; }
     .proof-item span { font-family: Impact, "Arial Black", sans-serif; font-size: 36px; letter-spacing: -.03em; }
 
+    .impact { background: #e7e8df; }
+    .impact-grid { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+    .impact-card { min-height: 350px; padding: 30px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; flex-direction: column; }
+    .impact-card h3 { max-width: 520px; margin: 54px 0 12px; font-family: Impact, "Arial Black", sans-serif; font-size: 40px; line-height: .98; text-transform: uppercase; }
+    .impact-card p { max-width: 520px; color: #62655d; margin: 0; }
+    .evidence { margin-top: auto; border-top: 1px solid var(--line); padding-top: 16px; }
+    .evidence strong { display: block; color: #526414; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
+    .evidence p { margin-top: 8px; font-size: 12px; line-height: 1.55; }
+
+    .technology { background: var(--paper); }
+    .technology-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .tech-stat { padding: 30px 18px; border-right: 1px solid var(--line); }
+    .tech-stat:last-child { border-right: 0; }
+    .tech-stat strong { display: block; color: #627315; font-family: Impact, "Arial Black", sans-serif; font-size: 48px; letter-spacing: -.03em; }
+    .tech-stat span { display: block; margin-top: 8px; color: #62655d; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; }
+
     section { scroll-margin-top: 40px; }
     .section-head {
       display: grid;
@@ -320,6 +336,8 @@
       .proof-item { border-right: 0; border-bottom: 1px solid rgba(23,25,23,.28); min-height: 74px; }
       .section-head { grid-template-columns: 1fr; gap: 24px; padding-top: 78px; }
       .audience-grid { grid-template-columns: repeat(2, 1fr); }
+      .impact-grid { grid-template-columns: 1fr; }
+      .technology-grid { grid-template-columns: repeat(2, 1fr); }
       .case-board { grid-template-columns: 1fr; }
       .case-visual { height: 560px; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.16); }
       .process { grid-template-columns: 1fr; }
@@ -346,6 +364,8 @@
       .section-head h2 { font-size: 48px; }
       .section-head p { font-size: 17px; }
       .audience-grid { grid-template-columns: 1fr; }
+      .impact-grid { grid-template-columns: 1fr; }
+      .technology-grid { grid-template-columns: 1fr 1fr; }
       .audience-card { min-height: 220px; }
       .audience-card h3 { margin-top: 52px; }
       .case-study { padding-bottom: 72px; }
@@ -367,8 +387,9 @@
       </a>
       <div class="nav-links">
         <a href="#platform">Platform</a>
-        <a href="#audiences">Use cases</a>
+        <a href="#impact">Who we help</a>
         <a href="#case-study">Case study</a>
+        <a href="#technology">Technology</a>
         <a class="nav-cta" href="#contact">Discuss a pilot</a>
       </div>
     </div>
@@ -378,9 +399,9 @@
     <header class="hero">
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow">Motion intelligence for real people</div>
-          <h1>Own the <em>move.</em></h1>
-          <p class="hero-lede">Movimento helps athletes, coaches, learners and creators understand movement—and turn that insight into better outcomes.</p>
+          <div class="eyebrow">Inclusive motion intelligence / Rydlr</div>
+          <h1>Move <em>beyond</em> limits.</h1>
+          <p class="hero-lede">For athletes, learners, creators and people with different physical abilities, Movimento turns video into movement intelligence that is more inclusive and useful.</p>
           <a class="button" href="#contact">Discuss a pilot</a>
         </div>
         <div class="motion-stage" aria-hidden="true">
@@ -435,6 +456,44 @@
           <article class="audience-card"><span class="audience-no">04</span><h3>Gaming</h3><p>Make body input more expressive and accessible to different players.</p></article>
           <article class="audience-card"><span class="audience-no">05</span><h3>Accessibility</h3><p>Adapt feedback to different bodies, abilities and ways of moving.</p></article>
           <article class="audience-card"><span class="audience-no">06</span><h3>Physical AI</h3><p>Give machines richer context about human movement and intent.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact" id="impact">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Impact / designed around people</div>
+            <h2>What changes when movement is understood?</h2>
+          </div>
+          <p>Start with the person and the outcome. Make the evidence, methodology and limitations visible.</p>
+        </div>
+        <div class="impact-grid reveal">
+          <article class="impact-card">
+            <span class="audience-no">01 / ATHLETES &amp; COACHES</span>
+            <h3>See movement clearly. Train with better insight.</h3>
+            <p>Explore video-based movement analysis for performance review, coaching and athlete development.</p>
+            <div class="evidence"><strong>Internal engineering benchmark</strong><p>Reported 32.7 mm MPJPE versus 44.0 mm for the earlier model. This is not a field-proven sports outcome.</p></div>
+          </article>
+          <article class="impact-card">
+            <span class="audience-no">02 / STUDENTS &amp; TRAINERS</span>
+            <h3>Make practical skills visible and teachable.</h3>
+            <p>Document demonstrations and support practical feedback with educators and learners.</p>
+            <div class="evidence"><strong>Proposed application</strong><p>Capture and review demonstrations, then validate usefulness with educators and learners before wider adoption.</p></div>
+          </article>
+          <article class="impact-card">
+            <span class="audience-no">03 / ANIMATORS &amp; PRODUCERS</span>
+            <h3>Turn real movement into expressive characters.</h3>
+            <p>Translate recorded motion into reusable inputs for visual storytelling and production.</p>
+            <div class="evidence"><strong>Technical pathway</strong><p>Capture → skeletal representation → reconstruction → artist review and retargeting.</p></div>
+          </article>
+          <article class="impact-card">
+            <span class="audience-no">05 / PEOPLE &amp; ACCESSIBILITY TEAMS</span>
+            <h3>Represent more ways of moving.</h3>
+            <p>Use variable skeletal configurations and inclusive approaches for seated and upper-body movement.</p>
+            <div class="evidence"><strong>Validation caveat</strong><p>Internal architecture and safeguards are documented, but real-world validation across affected communities remains necessary.</p></div>
+          </article>
         </div>
       </div>
     </section>
@@ -530,6 +589,24 @@
             <h3>Validation note</h3>
             <p>This is an unofficial, exploratory concept—not an official Team Kenya or LA28 design, and not evidence of performance outcomes. Real-world validation across bodies and applications remains ongoing.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="technology" id="technology">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Engineering, measured</div>
+            <h2>Smaller model. Faster inference.</h2>
+          </div>
+          <p>Selected internal results from Rydlr's engineering report. These figures are benchmarks, not independent certification or real-world outcome claims.</p>
+        </div>
+        <div class="technology-grid reveal">
+          <div class="tech-stat"><strong>54,197</strong><span>Production model parameters</span></div>
+          <div class="tech-stat"><strong>−91.1%</strong><span>Model size reduction</span></div>
+          <div class="tech-stat"><strong>17×</strong><span>Reported CPU speedup</span></div>
+          <div class="tech-stat"><strong>32.7 mm</strong><span>Reported 3D MPJPE</span></div>
         </div>
       </div>
     </section>
